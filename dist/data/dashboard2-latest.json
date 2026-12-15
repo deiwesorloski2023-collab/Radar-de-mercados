@@ -3,13 +3,13 @@
   "dashboard_id": "dashboard2",
   "dashboard_name": "Dashboard 2 - Radar Mercados de Aplicacao & Brand Owners Avient",
   "repository": "DRO26",
-  "generated_at": "2026-12-07T23:58:21.389Z",
-  "update_date": "2026-12-07",
-  "update_date_label": "07/12/2026",
+  "generated_at": "2026-12-15T07:53:01.567Z",
+  "update_date": "2026-12-15",
+  "update_date_label": "15/12/2026",
   "timezone": "America/Sao_Paulo",
   "analysis_window_days": 30,
-  "analysis_window_start": "2026-11-07",
-  "analysis_window_label": "07/11/2026 a 07/12/2026",
+  "analysis_window_start": "2026-11-15",
+  "analysis_window_label": "15/11/2026 a 15/12/2026",
   "status": "concluido com falhas por fonte",
   "executive_summary": [
     "Embalagens Plásticas: baixa movimentacao relevante nos ultimos 30 dias.",
@@ -49,46 +49,6 @@
   "secondary_items": [],
   "manual_review_items": [
     {
-      "item_id": "29289c96dc74cc11",
-      "title": "Beauty Rugól: 60% mais conteúdo e 30% menos plástico Redesign aproxima tradição e competitividade 7 de dezembro de 2026 · 2 min",
-      "source": "Revista Pack",
-      "source_id": "revista-pack",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "reducao_de_peso",
-        "cor_acabamento_cmf",
-        "lancamento"
-      ],
-      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Indica nova embalagem, redesign ou novo material. Conecta a sustentabilidade, PCR, rPET ou circularidade. Tags: reducao_de_peso, cor_acabamento_cmf, lancamento.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
-      "relevance_score": 80,
-      "relevance_level": "alta",
-      "recommended_action": "preparar argumento tecnico",
-      "url": "https://pack.com.br/rugol-redesenha-embalagem-de-creme-facial-com-30-menos-plastico/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Indica nova embalagem, redesign ou novo material.",
-        "Conecta a sustentabilidade, PCR, rPET ou circularidade.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Beauty Rugól: 60% mais conteúdo e 30% menos plástico Redesign aproxima tradição e competitividade 7 de dezembro de 2026 · 2 min"
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "24203ea6a60ed7eb",
       "title": "Reciclagem química viabiliza nova embalagem flexível para alimentos",
       "source": "EmbalagemMarca",
@@ -96,7 +56,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -136,7 +96,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -170,6 +130,44 @@
       "additional_sources": []
     },
     {
+      "item_id": "727addc6500c50b2",
+      "title": "Bebidas Verallia e Casa Perini: inovação sem redesign Quando a embalagem redefine o posicionamento do produto 10 de dezembro de 2026 · 2 min",
+      "source": "Revista Pack",
+      "source_id": "revista-pack",
+      "segment": "packaging",
+      "segment_label": "Embalagens Plásticas",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "",
+      "brand": "",
+      "tags": [
+        "cor_acabamento_cmf",
+        "lancamento"
+      ],
+      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
+      "why_relevant": "Data nao identificavel; enviar para revisao manual. Indica nova embalagem, redesign ou novo material. Tem conexao com cor, acabamento, textura, CMF ou design. Tags: cor_acabamento_cmf, lancamento.",
+      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
+      "relevance_score": 55,
+      "relevance_level": "media",
+      "recommended_action": "preparar argumento tecnico",
+      "url": "https://pack.com.br/casa-perini-utiliza-garrafa-classica-de-espumante-para-entrar-no-mercado-de-bebidas-sem-alcool/",
+      "origin_type": "noticia do site",
+      "from_edition": true,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Indica nova embalagem, redesign ou novo material.",
+        "Tem conexao com cor, acabamento, textura, CMF ou design.",
+        "Fonte setorial especializada."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://www.pack.com.br/",
+        "collected_title": "Bebidas Verallia e Casa Perini: inovação sem redesign Quando a embalagem redefine o posicionamento do produto 10 de dezembro de 2026 · 2 min"
+      },
+      "additional_sources": []
+    },
+    {
       "item_id": "b3c625ecb334385e",
       "title": "SUSTENTABILIDADE",
       "source": "EmbalagemMarca",
@@ -177,7 +175,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -216,7 +214,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -256,7 +254,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -288,14 +286,14 @@
       "additional_sources": []
     },
     {
-      "item_id": "64ce3da7147340e4",
-      "title": "Plástico representa até 85% dos resíduos encontrados em amostras de praias brasileiras",
+      "item_id": "311c473c989383d6",
+      "title": "Plástico representa até 85% dos resíduos encontrados em praias",
       "source": "EmbalagemMarca",
       "source_id": "embalagemmarca",
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -322,7 +320,7 @@
       "review_required": true,
       "raw": {
         "source_homepage": "https://embalagemmarca.com.br/",
-        "collected_title": "Plástico representa até 85% dos resíduos encontrados em amostras de praias brasileiras"
+        "collected_title": "Plástico representa até 85% dos resíduos encontrados em praias"
       },
       "additional_sources": []
     },
@@ -334,7 +332,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -366,6 +364,84 @@
       "additional_sources": []
     },
     {
+      "item_id": "86cf496ef1adaea7",
+      "title": "Como Hellmann’s reduziu o uso de plástico nas embalagens no Brasil",
+      "source": "EmbalagemMarca",
+      "source_id": "embalagemmarca",
+      "segment": "packaging",
+      "segment_label": "Embalagens Plásticas",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "",
+      "brand": "",
+      "tags": [
+        "PET",
+        "sustentabilidade",
+        "cor_acabamento_cmf"
+      ],
+      "summary": "EmbalagemMarca - Portal de Notícias do Setor de Embalagens | Packaging Brasil Ir para o conteúdo HOME SEÇÕES DESIGN SUSTENTABILIDADE EQUIPAMENTOS IMPRESSÃO ROTULAGEM TENDÊNCIAS MERCADOS ALIMENTOS BEBIDAS CUIDADOS PESSOAIS HOME CARE PERFUMES PET CARE TIPOS DE EMBALAGENS AÇO ALUMÍNIO CARTONADAS ASSÉPTICAS CELULÓSICAS FLEXÍVEIS PLÁSTICOS VIDRO NOTÍCIAS VÍDEOS GCE ANUNCIE HOME SEÇÕES DESIGN SUSTENTABILIDADE EQUIPAMENTOS ",
+      "why_relevant": "Data nao identificavel; enviar para revisao manual. Tem conexao com cor, acabamento, textura, CMF ou design. Menciona material, embalagem ou peca plastica. Tags: PET, sustentabilidade, cor_acabamento_cmf.",
+      "avient_connection": "Possivel oportunidade em materiais e resinas; cor, masterbatch, aditivos e acabamento.",
+      "relevance_score": 45,
+      "relevance_level": "baixa",
+      "recommended_action": "preparar argumento tecnico",
+      "url": "https://embalagemmarca.com.br/setores/hellmanns-reduz-plastico-embalagens/",
+      "origin_type": "noticia do site",
+      "from_edition": true,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Tem conexao com cor, acabamento, textura, CMF ou design.",
+        "Menciona material, embalagem ou peca plastica.",
+        "Fonte setorial especializada."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://embalagemmarca.com.br/",
+        "collected_title": "Como Hellmann’s reduziu o uso de plástico nas embalagens no Brasil"
+      },
+      "additional_sources": []
+    },
+    {
+      "item_id": "4e0180c96227ec7d",
+      "title": "Lições sobre embalagem que aprendi no dia a dia",
+      "source": "EmbalagemMarca",
+      "source_id": "embalagemmarca",
+      "segment": "packaging",
+      "segment_label": "Embalagens Plásticas",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "",
+      "brand": "",
+      "tags": [
+        "PET",
+        "sustentabilidade",
+        "cor_acabamento_cmf"
+      ],
+      "summary": "EmbalagemMarca - Portal de Notícias do Setor de Embalagens | Packaging Brasil Ir para o conteúdo HOME SEÇÕES DESIGN SUSTENTABILIDADE EQUIPAMENTOS IMPRESSÃO ROTULAGEM TENDÊNCIAS MERCADOS ALIMENTOS BEBIDAS CUIDADOS PESSOAIS HOME CARE PERFUMES PET CARE TIPOS DE EMBALAGENS AÇO ALUMÍNIO CARTONADAS ASSÉPTICAS CELULÓSICAS FLEXÍVEIS PLÁSTICOS VIDRO NOTÍCIAS VÍDEOS GCE ANUNCIE HOME SEÇÕES DESIGN SUSTENTABILIDADE EQUIPAMENTOS ",
+      "why_relevant": "Data nao identificavel; enviar para revisao manual. Tem conexao com cor, acabamento, textura, CMF ou design. Menciona material, embalagem ou peca plastica. Tags: PET, sustentabilidade, cor_acabamento_cmf.",
+      "avient_connection": "Possivel oportunidade em materiais e resinas; cor, masterbatch, aditivos e acabamento.",
+      "relevance_score": 45,
+      "relevance_level": "baixa",
+      "recommended_action": "preparar argumento tecnico",
+      "url": "https://embalagemmarca.com.br/setores/licoes-sobre-embalagem/",
+      "origin_type": "noticia do site",
+      "from_edition": true,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Tem conexao com cor, acabamento, textura, CMF ou design.",
+        "Menciona material, embalagem ou peca plastica.",
+        "Fonte setorial especializada."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://embalagemmarca.com.br/",
+        "collected_title": "Lições sobre embalagem que aprendi no dia a dia"
+      },
+      "additional_sources": []
+    },
+    {
       "item_id": "212674451ec04d18",
       "title": "Cargill leva marca Liza para azeites e inova com garrafa PET",
       "source": "EmbalagemMarca",
@@ -373,7 +449,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -406,14 +482,14 @@
       "additional_sources": []
     },
     {
-      "item_id": "5c67f1684860e1aa",
-      "title": "Braskem e Valgroup desenvolvem embalagem flexível para alimentos 100% produzida a partir de reciclagem química",
+      "item_id": "d7ea8076c5679946",
+      "title": "Casa Perini aposta no mercado zero álcool com embalagem tradicional de espumante",
       "source": "EmbalagemMarca",
       "source_id": "embalagemmarca",
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -427,7 +503,7 @@
       "relevance_score": 45,
       "relevance_level": "baixa",
       "recommended_action": "preparar argumento tecnico",
-      "url": "https://embalagemmarca.com.br/tipos-de-embalagens/braskem-valgroup/",
+      "url": "https://embalagemmarca.com.br/tipos-de-embalagens/casa-perini-espumante/",
       "origin_type": "noticia do site",
       "from_edition": true,
       "edition_date": "",
@@ -440,7 +516,46 @@
       "review_required": true,
       "raw": {
         "source_homepage": "https://embalagemmarca.com.br/",
-        "collected_title": "Braskem e Valgroup desenvolvem embalagem flexível para alimentos 100% produzida a partir de reciclagem química"
+        "collected_title": "Casa Perini aposta no mercado zero álcool com embalagem tradicional de espumante"
+      },
+      "additional_sources": []
+    },
+    {
+      "item_id": "0493f0b48d989e7b",
+      "title": "Vittaí e Tetra Pak lançam a primeira bebida à base de gergelim em embalagem cartonada do Brasil",
+      "source": "EmbalagemMarca",
+      "source_id": "embalagemmarca",
+      "segment": "packaging",
+      "segment_label": "Embalagens Plásticas",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "",
+      "brand": "",
+      "tags": [
+        "PET",
+        "sustentabilidade",
+        "cor_acabamento_cmf"
+      ],
+      "summary": "EmbalagemMarca - Portal de Notícias do Setor de Embalagens | Packaging Brasil Ir para o conteúdo HOME SEÇÕES DESIGN SUSTENTABILIDADE EQUIPAMENTOS IMPRESSÃO ROTULAGEM TENDÊNCIAS MERCADOS ALIMENTOS BEBIDAS CUIDADOS PESSOAIS HOME CARE PERFUMES PET CARE TIPOS DE EMBALAGENS AÇO ALUMÍNIO CARTONADAS ASSÉPTICAS CELULÓSICAS FLEXÍVEIS PLÁSTICOS VIDRO NOTÍCIAS VÍDEOS GCE ANUNCIE HOME SEÇÕES DESIGN SUSTENTABILIDADE EQUIPAMENTOS ",
+      "why_relevant": "Data nao identificavel; enviar para revisao manual. Tem conexao com cor, acabamento, textura, CMF ou design. Menciona material, embalagem ou peca plastica. Tags: PET, sustentabilidade, cor_acabamento_cmf.",
+      "avient_connection": "Possivel oportunidade em materiais e resinas; cor, masterbatch, aditivos e acabamento.",
+      "relevance_score": 45,
+      "relevance_level": "baixa",
+      "recommended_action": "preparar argumento tecnico",
+      "url": "https://embalagemmarca.com.br/tipos-de-embalagens/tetra-pak-gergelim/",
+      "origin_type": "noticia do site",
+      "from_edition": true,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Tem conexao com cor, acabamento, textura, CMF ou design.",
+        "Menciona material, embalagem ou peca plastica.",
+        "Fonte setorial especializada."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://embalagemmarca.com.br/",
+        "collected_title": "Vittaí e Tetra Pak lançam a primeira bebida à base de gergelim em embalagem cartonada do Brasil"
       },
       "additional_sources": []
     },
@@ -452,7 +567,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -492,7 +607,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -531,7 +646,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -570,7 +685,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -602,80 +717,6 @@
       "additional_sources": []
     },
     {
-      "item_id": "aa0deb39a0d48faf",
-      "title": "Qualy Vegê: óleo de cozinha usado se transforma em embalagem Electrolux utiliza filme shrink com 30% de plástico reciclado pós-consumo 2 de dezembro de 2026 · 2 min",
-      "source": "Revista Pack",
-      "source_id": "revista-pack",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "Electrolux",
-      "brand": "",
-      "tags": [
-        "PCR"
-      ],
-      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Menciona empresa prioritaria. Fonte setorial especializada. Tags: PCR.",
-      "avient_connection": "Possivel oportunidade em materiais e resinas.",
-      "relevance_score": 40,
-      "relevance_level": "baixa",
-      "recommended_action": "monitorar",
-      "url": "https://pack.com.br/braskem-conquista-sete-premios-com-tres-projetos-de-embalagens-circulares/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona empresa prioritaria.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Qualy Vegê: óleo de cozinha usado se transforma em embalagem Electrolux utiliza filme shrink com 30% de plástico reciclado pós-consumo 2 de dezembro de 2026 · 2 min"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "7eec8e55342fd646",
-      "title": "02 de out. de 2026 Preto e dourado: o design de uma garrafa que quer ser reconhecida à primeira vista",
-      "source": "Instituto de Embalagens",
-      "source_id": "instituto-embalagens",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade",
-        "cor_acabamento_cmf"
-      ],
-      "summary": "Página inicial - Instituto de Embalagens Próximo curso Fórum Embalagem e Sustentabilidade Mulheres Webinar O Instituto Cursos e eventos Livros Sustentabilidade Artigos Galeria Seja um patrocinador Contato Conheça também Loja de livros Clube de embalagens Espaço de inspiração e conexão para profissionais de embalagens.",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Tem conexao com cor, acabamento, textura, CMF ou design. Menciona material, embalagem ou peca plastica. Tags: garrafa, sustentabilidade, cor_acabamento_cmf.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento; embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 35,
-      "relevance_level": "baixa",
-      "recommended_action": "preparar argumento tecnico",
-      "url": "https://clubedaembalagem.com.br/noticias/cerveja-proibida-extra-puro-malte-600ml.png/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Menciona material, embalagem ou peca plastica."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://institutodeembalagens.com.br/",
-        "collected_title": "02 de out. de 2026 Preto e dourado: o design de uma garrafa que quer ser reconhecida à primeira vista"
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "714dea7b23e8ba92",
       "title": "WEPINK CELEBRA 5 ANOS DE ATUAÇÃO COM LANÇAMENTO DA FRAGRÂNCIA EXCLUSIVA VF",
       "source": "Embanews",
@@ -683,13 +724,13 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "lancamento"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Fonte setorial especializada. Tags: lancamento.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": 30,
@@ -719,13 +760,13 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "lancamento"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Fonte setorial especializada. Tags: lancamento.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": 30,
@@ -748,6 +789,42 @@
       "additional_sources": []
     },
     {
+      "item_id": "1eb3f8e9f6d9af52",
+      "title": "Bebidas Por trás da embalagem, entretanto, existe uma cadeia que merece tanta atenção quanto o design. 2 de setembro de 2026 · 2 min",
+      "source": "Revista Pack",
+      "source_id": "revista-pack",
+      "segment": "packaging",
+      "segment_label": "Embalagens Plásticas",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "",
+      "brand": "",
+      "tags": [
+        "cor_acabamento_cmf"
+      ],
+      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
+      "why_relevant": "Data nao identificavel; enviar para revisao manual. Tem conexao com cor, acabamento, textura, CMF ou design. Fonte setorial especializada. Tags: cor_acabamento_cmf.",
+      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
+      "relevance_score": 30,
+      "relevance_level": "baixa",
+      "recommended_action": "preparar argumento tecnico",
+      "url": "https://pack.com.br/quando-a-embalagem-tambem-quer-fazer-parte-da-paisagem/",
+      "origin_type": "noticia do site",
+      "from_edition": true,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Tem conexao com cor, acabamento, textura, CMF ou design.",
+        "Fonte setorial especializada."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://www.pack.com.br/",
+        "collected_title": "Bebidas Por trás da embalagem, entretanto, existe uma cadeia que merece tanta atenção quanto o design. 2 de setembro de 2026 · 2 min"
+      },
+      "additional_sources": []
+    },
+    {
       "item_id": "f5f4f92459ac70f7",
       "title": "CORONA LANÇA LATA COM ABERTURA TOTAL DA TAMPA",
       "source": "Embanews",
@@ -755,13 +832,13 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "tampa"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
       "relevance_score": 25,
@@ -791,13 +868,13 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "garrafa"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
       "relevance_score": 25,
@@ -827,13 +904,13 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "garrafa"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
       "relevance_score": 25,
@@ -856,78 +933,6 @@
       "additional_sources": []
     },
     {
-      "item_id": "df7e25a03f99e86e",
-      "title": "Bebidas Sidel: controle inteligente no sopro de PET Recuperação de até 35% do ar de sopro 4 de dezembro de 2026 · 4 min",
-      "source": "Revista Pack",
-      "source_id": "revista-pack",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "PET"
-      ],
-      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em materiais e resinas.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://pack.com.br/da-automacao-a-eficiencia-o-controle-inteligente-ganha-espaco-no-sopro-de-pet-2/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Bebidas Sidel: controle inteligente no sopro de PET Recuperação de até 35% do ar de sopro 4 de dezembro de 2026 · 4 min"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "91f57ba65622a093",
-      "title": "02 de out. de 2026 Biscoitê e Neymar Jr. se unem e apresentam nova linha de biscoitos colecionáveis",
-      "source": "Instituto de Embalagens",
-      "source_id": "instituto-embalagens",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade",
-        "lancamento"
-      ],
-      "summary": "Página inicial - Instituto de Embalagens Próximo curso Fórum Embalagem e Sustentabilidade Mulheres Webinar O Instituto Cursos e eventos Livros Sustentabilidade Artigos Galeria Seja um patrocinador Contato Conheça também Loja de livros Clube de embalagens Espaço de inspiração e conexão para profissionais de embalagens.",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 20,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://clubedaembalagem.com.br/noticias/futi-arena-biscoite-neymar-jr-bonecos-colecionaveis.png/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Sinaliza lancamento, nova linha ou expansao industrial."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://institutodeembalagens.com.br/",
-        "collected_title": "02 de out. de 2026 Biscoitê e Neymar Jr. se unem e apresentam nova linha de biscoitos colecionáveis"
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "faa78be2dd3afa26",
       "title": "Sustentabilidade",
       "source": "Embanews",
@@ -935,13 +940,13 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "sustentabilidade"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": 10,
@@ -970,11 +975,11 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": 10,
@@ -1003,14 +1008,14 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "PCR",
         "sustentabilidade"
       ],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Possivel oportunidade em materiais e resinas.",
       "relevance_score": 10,
@@ -1032,49 +1037,14 @@
       "additional_sources": []
     },
     {
-      "item_id": "cc3edea3120eb60e",
-      "title": "Indústria Não basta reciclar. É preciso fazer a conta fechar. Economia circular: quem vai financiar essa transição? 4 de dezembro de 2026 · 2 min",
+      "item_id": "946fda69aec6ad1b",
+      "title": "Alimentos A embalagem metálica permite longa conservação sem necessidade de refrigeração 6 de agosto de 2026 · 2 min",
       "source": "Revista Pack",
       "source_id": "revista-pack",
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade"
-      ],
-      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 10,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://pack.com.br/economia-circular-quem-fara-a-conta-fechar/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Indústria Não basta reciclar. É preciso fazer a conta fechar. Economia circular: quem vai financiar essa transição? 4 de dezembro de 2026 · 2 min"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "1fdb5e3f71b5c32b",
-      "title": "Indústria Brasil: os desafios da triagem de resíduos plásticos Modernização amplia capacidade de triagem em 74% 4 de dezembro de 2026 · 4 min",
-      "source": "Revista Pack",
-      "source_id": "revista-pack",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
@@ -1084,7 +1054,7 @@
       "relevance_score": 10,
       "relevance_level": "baixa",
       "recommended_action": "descartar",
-      "url": "https://pack.com.br/novas-exigencias-de-circularidade-desafiam-a-infraestrutura-de-reciclagem/",
+      "url": "https://pack.com.br/sardinha-em-lata-ganha-espaco-entre-consumidores-50-e-reforca-valor-nutricional-aliado-a-praticidade/",
       "origin_type": "noticia do site",
       "from_edition": true,
       "edition_date": "",
@@ -1095,75 +1065,7 @@
       "review_required": true,
       "raw": {
         "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Indústria Brasil: os desafios da triagem de resíduos plásticos Modernização amplia capacidade de triagem em 74% 4 de dezembro de 2026 · 4 min"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "7da1906ce05912aa",
-      "title": "Indústria Economia estimada de 72 toneladas de plástico por ano. Redução de 40% nas perdas de embalagens. 3 de dezembro de 2026 · 2 min",
-      "source": "Revista Pack",
-      "source_id": "revista-pack",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [],
-      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 10,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://pack.com.br/colorfix-utiliza-grafeno-para-reduzir-a-espessura-de-filmes-plasticos/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Indústria Economia estimada de 72 toneladas de plástico por ano. Redução de 40% nas perdas de embalagens. 3 de dezembro de 2026 · 2 min"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "7a0b06dc83c6c79b",
-      "title": "Indústria Sustentabilidade dentro da fábrica 21 de setembro de 2026 · 2 min",
-      "source": "Revista Pack",
-      "source_id": "revista-pack",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade"
-      ],
-      "summary": "Home - Pack Ir para o conteúdo Uma publicação Editora Banas — desde 1994 Linkedin Instagram Search Linkedin Instagram Newsletter Anunciar Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Alimentos Bebidas Beauty Pharma & Saúde Indústria Varejo & E-commerce Pack Insights Revista Conectados com quem decide o setor Alimentos Bebidas Pharma & Saúde Beauty Indústria Varejo & E-co",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 10,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://pack.com.br/abb-planta-700-arvores-em-sorocaba-e-reduz-temperatura-da-fabrica-em-ate-3c/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.pack.com.br/",
-        "collected_title": "Indústria Sustentabilidade dentro da fábrica 21 de setembro de 2026 · 2 min"
+        "collected_title": "Alimentos A embalagem metálica permite longa conservação sem necessidade de refrigeração 6 de agosto de 2026 · 2 min"
       },
       "additional_sources": []
     },
@@ -1175,7 +1077,7 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Consul",
       "brand": "",
       "tags": [],
@@ -1203,142 +1105,6 @@
       "additional_sources": []
     },
     {
-      "item_id": "5f6f9071f890e47c",
-      "title": "Próximo curso Fórum Embalagem e Sustentabilidade",
-      "source": "Instituto de Embalagens",
-      "source_id": "instituto-embalagens",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade"
-      ],
-      "summary": "Página inicial - Instituto de Embalagens Próximo curso Fórum Embalagem e Sustentabilidade Mulheres Webinar O Instituto Cursos e eventos Livros Sustentabilidade Artigos Galeria Seja um patrocinador Contato Conheça também Loja de livros Clube de embalagens Espaço de inspiração e conexão para profissionais de embalagens.",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 0,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://lp.institutodeembalagens.com.br/forum-embalagem-sustentabilidade/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://institutodeembalagens.com.br/",
-        "collected_title": "Próximo curso Fórum Embalagem e Sustentabilidade"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "73986d91d19807f8",
-      "title": "Sustentabilidade",
-      "source": "Instituto de Embalagens",
-      "source_id": "instituto-embalagens",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade"
-      ],
-      "summary": "Página inicial - Instituto de Embalagens Próximo curso Fórum Embalagem e Sustentabilidade Mulheres Webinar O Instituto Cursos e eventos Livros Sustentabilidade Artigos Galeria Seja um patrocinador Contato Conheça também Loja de livros Clube de embalagens Espaço de inspiração e conexão para profissionais de embalagens.",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 0,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://lp.institutodeembalagens.com.br/aymee/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://institutodeembalagens.com.br/",
-        "collected_title": "Sustentabilidade"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "1e0006066409ca10",
-      "title": "Livro Embalagem & Sustentabilidade Ver mais",
-      "source": "Instituto de Embalagens",
-      "source_id": "instituto-embalagens",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade"
-      ],
-      "summary": "Página inicial - Instituto de Embalagens Próximo curso Fórum Embalagem e Sustentabilidade Mulheres Webinar O Instituto Cursos e eventos Livros Sustentabilidade Artigos Galeria Seja um patrocinador Contato Conheça também Loja de livros Clube de embalagens Espaço de inspiração e conexão para profissionais de embalagens.",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 0,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://betterpackagingbetterworld.com/pt-br/packagingandsustainability",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://institutodeembalagens.com.br/",
-        "collected_title": "Livro Embalagem & Sustentabilidade Ver mais"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "6e4075b672e9b8ec",
-      "title": "02 de out. de 2026 Catador vê renda mensal de R$ 1,5 mil subir para mais de R$ 3 mil com venda de recicláveis",
-      "source": "Instituto de Embalagens",
-      "source_id": "instituto-embalagens",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "sustentabilidade"
-      ],
-      "summary": "Página inicial - Instituto de Embalagens Próximo curso Fórum Embalagem e Sustentabilidade Mulheres Webinar O Instituto Cursos e eventos Livros Sustentabilidade Artigos Galeria Seja um patrocinador Contato Conheça também Loja de livros Clube de embalagens Espaço de inspiração e conexão para profissionais de embalagens.",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": 0,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://clubedaembalagem.com.br/noticias/green-mining-reciclagem-catadores-estacao-preco-de-fabrica.png/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://institutodeembalagens.com.br/",
-        "collected_title": "02 de out. de 2026 Catador vê renda mensal de R$ 1,5 mil subir para mais de R$ 3 mil com venda de recicláveis"
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "24aa2defb1855406",
       "title": "ESTRATÉGIA, EXECUÇÃO E PESSOAS: O TRIÂNGULO DA PERFORMANCE SUSTENTÁVEL",
       "source": "Embanews",
@@ -1346,11 +1112,11 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": -30,
@@ -1380,11 +1146,11 @@
       "segment": "packaging",
       "segment_label": "Embalagens Plásticas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
-      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 7 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (76) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) A",
+      "summary": "Embanews – Conectando fabricantes e usuários do setor de embalagens Skip to content 14 de dezembro de 2026 YouTube LinkedIn Instagram Facebook Embanews Conectando fabricantes e usuários do setor de embalagens Categorias Categorias Selecionar categoria 2016 (1) 2017 (1) 2018 (1) 2019 (1) 2020 (1) 2023 (8) 2024 (127) 2025 (122) 2026 (78) Abril (24) Ação Social (1) Agosto (23) AI (7) Alimento Gourmet (2) Alimentos (11) ",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": -30,
@@ -1407,122 +1173,6 @@
       "additional_sources": []
     },
     {
-      "item_id": "306dad0fff673a99",
-      "title": "soluções em foco Coca-Cola Andina agora também produz cerveja Sustentabilidade, qualidade e eficiência orientaram a escolha da Krones e...",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "Coca-Cola",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Menciona empresa prioritaria. Menciona material, embalagem ou peca plastica. Tags: garrafa, sustentabilidade.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 55,
-      "relevance_level": "media",
-      "recommended_action": "mapear oportunidade",
-      "url": "https://engarrafadormoderno.com.br/solucoes-em-foco/coca-cola-andina-agora-tambem-produz-cerveja",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona empresa prioritaria.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "soluções em foco Coca-Cola Andina agora também produz cerveja Sustentabilidade, qualidade e eficiência orientaram a escolha da Krones e..."
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "c639b39ae315ed71",
-      "title": "Solar Coca-Cola estabeleceu o objetivo de atingir a neutralidade de PET em solo mato-grossense até o final de 2026",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "Coca-Cola",
-      "brand": "",
-      "tags": [
-        "PET",
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Menciona empresa prioritaria. Menciona material, embalagem ou peca plastica. Tags: PET, garrafa, sustentabilidade.",
-      "avient_connection": "Possivel oportunidade em materiais e resinas; embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 55,
-      "relevance_level": "media",
-      "recommended_action": "mapear oportunidade",
-      "url": "https://engarrafadormoderno.com.br/web-stories/economia-prateada",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona empresa prioritaria.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "Solar Coca-Cola estabeleceu o objetivo de atingir a neutralidade de PET em solo mato-grossense até o final de 2026"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "a684aef241e4a91c",
-      "title": "Empresas Salton celebra trajetória centenária com espumante de... Vinícola mais antiga em atividade no Brasil marca o aniversário de 116 anos com lançamento...",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade",
-        "lancamento"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Menciona material, embalagem ou peca plastica. Tags: garrafa, sustentabilidade, lancamento.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 45,
-      "relevance_level": "baixa",
-      "recommended_action": "monitorar",
-      "url": "https://engarrafadormoderno.com.br/empresas/salton-celebra-trajetoria-centenaria-com-espumante-de-edicao-limitada",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Sinaliza lancamento, nova linha ou expansao industrial.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "Empresas Salton celebra trajetória centenária com espumante de... Vinícola mais antiga em atividade no Brasil marca o aniversário de 116 anos com lançamento..."
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "74d488f0addb90bb",
       "title": "Sustentabilidade",
       "source": "Coca-Cola Brasil",
@@ -1530,7 +1180,7 @@
       "segment": "beverages",
       "segment_label": "Bebidas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Coca-Cola Brasil",
       "brand": "",
       "tags": [
@@ -1559,228 +1209,6 @@
       "additional_sources": []
     },
     {
-      "item_id": "a295a76c54ad12aa",
-      "title": "Sustentabilidade",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://engarrafadormoderno.com.br/categoria/sustentabilidade",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "Sustentabilidade"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "67d3d7e3ed00c76f",
-      "title": "soluções em foco Cervejaria 4.0: automação inteligente e... Uma planta real, inteligente e sustentável, que mostra como a tecnologia...",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://engarrafadormoderno.com.br/solucoes-em-foco/cervejaria-4-0-automacao-inteligente-e-eficiencia-energetica",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "soluções em foco Cervejaria 4.0: automação inteligente e... Uma planta real, inteligente e sustentável, que mostra como a tecnologia..."
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "ca81c489729faf39",
-      "title": "soluções em foco Embalagem bem pensada Um sistema de linha totalmente automatizado e baseado em dados para o...",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://engarrafadormoderno.com.br/solucoes-em-foco/embalagem-bem-pensada",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "soluções em foco Embalagem bem pensada Um sistema de linha totalmente automatizado e baseado em dados para o..."
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "8f5d254bca57260b",
-      "title": "Mundo Valgroup redireciona investimentos para... Companhia mantém reciclagem como pilar estratégico de crescimento e...",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://engarrafadormoderno.com.br/mundo/valgroup-redireciona-investimentos-para-acelerar-crescimento-estrategico-na-europa",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "Mundo Valgroup redireciona investimentos para... Companhia mantém reciclagem como pilar estratégico de crescimento e..."
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "befa4828f34df272",
-      "title": "Embalagens N.OVO chega ao mercado em embalagem... Produto lançado pela Mantiqueira Brasil elimina necessidade de cadeia...",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://engarrafadormoderno.com.br/embalagens/n-ovo-chega-ao-mercado-em-embalagem-cartonada",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "Embalagens N.OVO chega ao mercado em embalagem... Produto lançado pela Mantiqueira Brasil elimina necessidade de cadeia..."
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "88f72ea46ddb3101",
-      "title": "Engarrafador Moderno",
-      "source": "Engarrafador Moderno",
-      "source_id": "engarrafador-moderno",
-      "segment": "beverages",
-      "segment_label": "Bebidas",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "garrafa",
-        "sustentabilidade"
-      ],
-      "summary": "Engarrafador Moderno • A plataforma de conteúdo da cadeia de valor de bebidas Menu A plataforma de conteúdo da cadeia de valor de bebidas Busca Mercado Tecnologia Processos Embalagens Ingredientes Sustentabilidade Agenda Vídeos Edições Beverage Day Notícias Gestão Craft beer Empresas Mundo Agronegócios Pessoas Marketing Fale Conosco Assinatura Anúncios (Login) El Niño pode mudar as prioridades do consumidor brasileir",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Possivel oportunidade em embalagem plastica, componentes e reciclabilidade.",
-      "relevance_score": 25,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://engarrafadormoderno.com.br/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Menciona material, embalagem ou peca plastica.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://engarrafadormoderno.com.br/",
-        "collected_title": "Engarrafador Moderno"
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "8d8e8abe0e9f3bd3",
       "title": "Sustentabilidade",
       "source": "ABIA",
@@ -1788,7 +1216,7 @@
       "segment": "beverages",
       "segment_label": "Bebidas",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
@@ -1824,7 +1252,7 @@
       "segment": "appliances",
       "segment_label": "Eletrodomésticos",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Electrolux",
       "brand": "",
       "tags": [
@@ -1861,7 +1289,7 @@
       "segment": "appliances",
       "segment_label": "Eletrodomésticos",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Whirlpool / Brastemp / Consul",
       "brand": "",
       "tags": [
@@ -1891,191 +1319,40 @@
       "additional_sources": []
     },
     {
-      "item_id": "e00d407fec0ea92e",
-      "title": "Pantone elege Aqua Splash como Cor do Ano 2027 e aponta novos caminhos para o design",
-      "source": "Eletrolar News / Portal Eletrolar",
-      "source_id": "eletrolar-news",
+      "item_id": "5defbc6574940616",
+      "title": "Lançamentos Máquina de Café Automática Krups Coffee Crush Experience CCE1 Voltagem 127V 220V R$ 2 . 599 , 99 à vista ou até 10 x R$ 259 , 99 sem juros ADICIONAR AO CARRINHO",
+      "source": "Arno / Groupe SEB",
+      "source_id": "arno-groupe-seb",
       "segment": "appliances",
       "segment_label": "Eletrodomésticos",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "Britania",
+      "consulted_at": "2026-12-15",
+      "company": "Arno / Groupe SEB",
       "brand": "",
       "tags": [
-        "cor_acabamento_cmf"
+        "lancamento"
       ],
-      "summary": "O modelo passa a ser vendido ao dezembro 7, 2026 Britânia prevê vender 5 mi de ventiladores e umidificadores dezembro 7, 2026 Havan no Paraguai: empresa estuda investir US$ 250 milhões Últimas notícias Bertolucci reúne design autoral e trabalho artesanal em duas coleções de iluminação 28 minutos ago Elgin registra alta de 136% nos pedidos online em novembro 1 hora ago YANGWANG U9X chega ao Gran Turismo 7 2 horas ago ",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Menciona empresa prioritaria. Tem conexao com cor, acabamento, textura, CMF ou design. Tags: cor_acabamento_cmf.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
-      "relevance_score": 60,
-      "relevance_level": "media",
-      "recommended_action": "preparar argumento tecnico",
-      "url": "https://allconnected.media/pantone-elege-aqua-splash-como-cor-do-ano-2027-e-aponta-novos-caminhos-para-o-design/",
+      "summary": "Loja Oficial Arno | Eletroportáteis, Panelas, Utensílios e muito mais para o seu lar Minha conta Até 10x sem juros Condições exclusivas de pagamento com parcela mínima de R$ 50 Super descontos Produtos com preços imperdíveis para você na nossa seleção de Ofertas Desconto de 5% no PIX Ganhe descontos exclusivos em suas compras com pagamento via Pix Entrega para todo o Brasil Frete Grátis para Sul e Sudeste em compras ",
+      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
+      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
+      "relevance_score": 15,
+      "relevance_level": "baixa",
+      "recommended_action": "descartar",
+      "url": "https://www.arno.com.br/maquina-de-cafe-automatica-krups-coffee-crush-experience-cce1-8010001523/p",
       "origin_type": "noticia do site",
-      "from_edition": true,
+      "from_edition": false,
       "edition_date": "",
       "classification_reasons": [
         "Data nao identificavel; enviar para revisao manual.",
         "Menciona empresa prioritaria.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.eletrolarnews.com.br/",
-        "collected_title": "Pantone elege Aqua Splash como Cor do Ano 2027 e aponta novos caminhos para o design"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "b32c7da25715e731",
-      "title": "Arquitetura & Design",
-      "source": "Eletrolar News / Portal Eletrolar",
-      "source_id": "eletrolar-news",
-      "segment": "appliances",
-      "segment_label": "Eletrodomésticos",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "cor_acabamento_cmf",
-        "expansao_industrial"
-      ],
-      "summary": "All Connected - Varejo, consumo, gestão, mercado e tecnologia: Página Inicial Consumo Comportamento e Tendências Eletroeletrônicos Eventos Futuro da Mobilidade Arquitetura & Design Gestão CEOs e Liderança ESG Estratégia Pessoas, Cultura e Carreira Mercado Empresas Investimentos e Expansão Movimentações de mercado Resultados Tecnologia Automação e Indústria 4.0 Cloud e Dados Cibersegurança Inteligência Artificial Vare",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Tem conexao com cor, acabamento, textura, CMF ou design. Tags: cor_acabamento_cmf, expansao_industrial.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
-      "relevance_score": 50,
-      "relevance_level": "media",
-      "recommended_action": "mapear oportunidade",
-      "url": "https://allconnected.media/category/consumo/arquitetura-design/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
         "Sinaliza lancamento, nova linha ou expansao industrial.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Fonte setorial especializada."
+        "Fonte oficial de empresa ou associacao.",
+        "Termos de exclusao comercial ou varejo sem sinal tecnico."
       ],
       "review_required": true,
       "raw": {
-        "source_homepage": "https://www.eletrolarnews.com.br/",
-        "collected_title": "Arquitetura & Design"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "155b1138d9b0c800",
-      "title": "Bertolucci reúne design autoral e trabalho artesanal em duas coleções de iluminação",
-      "source": "Eletrolar News / Portal Eletrolar",
-      "source_id": "eletrolar-news",
-      "segment": "appliances",
-      "segment_label": "Eletrodomésticos",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "cor_acabamento_cmf",
-        "expansao_industrial"
-      ],
-      "summary": "All Connected - Varejo, consumo, gestão, mercado e tecnologia: Página Inicial Consumo Comportamento e Tendências Eletroeletrônicos Eventos Futuro da Mobilidade Arquitetura & Design Gestão CEOs e Liderança ESG Estratégia Pessoas, Cultura e Carreira Mercado Empresas Investimentos e Expansão Movimentações de mercado Resultados Tecnologia Automação e Indústria 4.0 Cloud e Dados Cibersegurança Inteligência Artificial Vare",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Tem conexao com cor, acabamento, textura, CMF ou design. Tags: cor_acabamento_cmf, expansao_industrial.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
-      "relevance_score": 50,
-      "relevance_level": "media",
-      "recommended_action": "mapear oportunidade",
-      "url": "https://allconnected.media/bertolucci-reune-design-autoral-e-trabalho-artesanal-em-duas-colecoes-de-iluminacao/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Sinaliza lancamento, nova linha ou expansao industrial.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.eletrolarnews.com.br/",
-        "collected_title": "Bertolucci reúne design autoral e trabalho artesanal em duas coleções de iluminação"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "6c6db79e9932e4af",
-      "title": "Maison&Objet 2027 coloca os sentidos no centro do design, da hotelaria e do varejo",
-      "source": "Eletrolar News / Portal Eletrolar",
-      "source_id": "eletrolar-news",
-      "segment": "appliances",
-      "segment_label": "Eletrodomésticos",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "cor_acabamento_cmf",
-        "expansao_industrial"
-      ],
-      "summary": "All Connected - Varejo, consumo, gestão, mercado e tecnologia: Página Inicial Consumo Comportamento e Tendências Eletroeletrônicos Eventos Futuro da Mobilidade Arquitetura & Design Gestão CEOs e Liderança ESG Estratégia Pessoas, Cultura e Carreira Mercado Empresas Investimentos e Expansão Movimentações de mercado Resultados Tecnologia Automação e Indústria 4.0 Cloud e Dados Cibersegurança Inteligência Artificial Vare",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Tem conexao com cor, acabamento, textura, CMF ou design. Tags: cor_acabamento_cmf, expansao_industrial.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
-      "relevance_score": 50,
-      "relevance_level": "media",
-      "recommended_action": "mapear oportunidade",
-      "url": "https://allconnected.media/maisonobjet-2027-coloca-os-sentidos-no-centro-do-design-da-hotelaria-e-do-varejo/",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Sinaliza lancamento, nova linha ou expansao industrial.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.eletrolarnews.com.br/",
-        "collected_title": "Maison&Objet 2027 coloca os sentidos no centro do design, da hotelaria e do varejo"
-      },
-      "additional_sources": []
-    },
-    {
-      "item_id": "bbcb5966e9d4d2a6",
-      "title": "A brasilidade virou tendência? Cristiane Rosenbaum explica o novo mercado do design (T03 EP06)",
-      "source": "Eletrolar News / Portal Eletrolar",
-      "source_id": "eletrolar-news",
-      "segment": "appliances",
-      "segment_label": "Eletrodomésticos",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [
-        "cor_acabamento_cmf",
-        "expansao_industrial"
-      ],
-      "summary": "All Connected - Varejo, consumo, gestão, mercado e tecnologia: Página Inicial Consumo Comportamento e Tendências Eletroeletrônicos Eventos Futuro da Mobilidade Arquitetura & Design Gestão CEOs e Liderança ESG Estratégia Pessoas, Cultura e Carreira Mercado Empresas Investimentos e Expansão Movimentações de mercado Resultados Tecnologia Automação e Indústria 4.0 Cloud e Dados Cibersegurança Inteligência Artificial Vare",
-      "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Tem conexao com cor, acabamento, textura, CMF ou design. Tags: cor_acabamento_cmf, expansao_industrial.",
-      "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
-      "relevance_score": 50,
-      "relevance_level": "media",
-      "recommended_action": "mapear oportunidade",
-      "url": "https://www.youtube.com/watch?v=ooQxSGiEv7w",
-      "origin_type": "noticia do site",
-      "from_edition": true,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Sinaliza lancamento, nova linha ou expansao industrial.",
-        "Tem conexao com cor, acabamento, textura, CMF ou design.",
-        "Fonte setorial especializada."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://www.eletrolarnews.com.br/",
-        "collected_title": "A brasilidade virou tendência? Cristiane Rosenbaum explica o novo mercado do design (T03 EP06)"
+        "source_homepage": "https://www.arno.com.br/",
+        "collected_title": "Lançamentos Máquina de Café Automática Krups Coffee Crush Experience CCE1 Voltagem 127V 220V R$ 2 . 599 , 99 à vista ou até 10 x R$ 259 , 99 sem juros ADICIONAR AO CARRINHO"
       },
       "additional_sources": []
     },
@@ -2087,7 +1364,7 @@
       "segment": "appliances",
       "segment_label": "Eletrodomésticos",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Arno / Groupe SEB",
       "brand": "",
       "tags": [
@@ -2125,7 +1402,7 @@
       "segment": "appliances",
       "segment_label": "Eletrodomésticos",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
@@ -2160,7 +1437,7 @@
       "segment": "appliances",
       "segment_label": "Eletrodomésticos",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
@@ -2188,39 +1465,6 @@
       "additional_sources": []
     },
     {
-      "item_id": "09a60d5f9f083435",
-      "title": "Eletrodomésticos Tecnologia que transforma a rotina. Explorar Eletrodomésticos",
-      "source": "Eletrolar Show",
-      "source_id": "eletrolar-show",
-      "segment": "appliances",
-      "segment_label": "Eletrodomésticos",
-      "publication_date": null,
-      "consulted_at": "2026-12-07",
-      "company": "",
-      "brand": "",
-      "tags": [],
-      "summary": "Eletrolar Show All Connected | 21 a 24 de junho de 2027, São Paulo Ir para o conteúdo Electronics Home México Electronics Home Argentina Aircon All Connected Media Azul Play Montagem Eletrolar Show Expo Ferramentas Brasil Future Mobility Global Supplier Grupo Eletrolar Interior Lifestyle South America 21–24 jun 2027 Distrito Anhembi São Paulo - Brasil Home Expositor Visitante Conteúdo Imprensa & Parcerias Quero Visit",
-      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
-      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
-      "relevance_score": -40,
-      "relevance_level": "baixa",
-      "recommended_action": "descartar",
-      "url": "https://eletrolarshow.com.br/setores/eletrodomesticos/",
-      "origin_type": "noticia do site",
-      "from_edition": false,
-      "edition_date": "",
-      "classification_reasons": [
-        "Data nao identificavel; enviar para revisao manual.",
-        "Sem conexao clara com produto, embalagem, material, design ou oportunidade."
-      ],
-      "review_required": true,
-      "raw": {
-        "source_homepage": "https://eletrolarshow.com.br/",
-        "collected_title": "Eletrodomésticos Tecnologia que transforma a rotina. Explorar Eletrodomésticos"
-      },
-      "additional_sources": []
-    },
-    {
       "item_id": "9db8253dfd8cdf5a",
       "title": "Dove apresenta nova linha Cachos Esculturais + Ácido Linoleico",
       "source": "Unilever Brasil / Unilever Global",
@@ -2228,7 +1472,7 @@
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Unilever Brasil / Unilever Global",
       "brand": "",
       "tags": [
@@ -2266,7 +1510,7 @@
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Unilever Brasil / Unilever Global",
       "brand": "",
       "tags": [
@@ -2302,7 +1546,7 @@
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Unilever Brasil / Unilever Global",
       "brand": "",
       "tags": [
@@ -2338,7 +1582,7 @@
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "Unilever Brasil / Unilever Global",
       "brand": "",
       "tags": [
@@ -2374,7 +1618,7 @@
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "P&G Brasil / P&G Global",
       "brand": "",
       "tags": [
@@ -2403,6 +1647,77 @@
       "additional_sources": []
     },
     {
+      "item_id": "9d6fe04cc1ad504c",
+      "title": "Campanha Terry Crews apresenta nova linha de vans da Volkswagen Criada pela AlmapBBDO, iniciativa marca a entrada da Volkswagen Caminhões e Ônibus no mercado de vans",
+      "source": "Meio & Mensagem",
+      "source_id": "meio-mensagem-consumer",
+      "segment": "consumer_goods",
+      "segment_label": "Bens de Consumo",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "",
+      "brand": "",
+      "tags": [
+        "lancamento"
+      ],
+      "summary": "Meio e Mensagem - Marketing, Mídia e Comunicação Menu Principal Login Seções Notícias Comunicação Marketing Mídia Gente Opinião ProXXIma Women To Watch Plataformas Podcasts Vídeos Webinars Banca Digital Portfólio de Agências Reports Coberturas Cannes Lions SXSW MWC NRF WW Summit Evento ProXXIma Maximídia Effie Awards Caboré Especiais Editoriais 100 Dias de Inovação Marketing na Olimpíada Drops Agências & Anunciantes ",
+      "why_relevant": "Data nao identificavel; enviar para revisao manual. Sinaliza lancamento, nova linha ou expansao industrial. Fonte setorial especializada. Tags: lancamento.",
+      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
+      "relevance_score": 30,
+      "relevance_level": "baixa",
+      "recommended_action": "monitorar",
+      "url": "https://www.meioemensagem.com.br/comunicacao/terry-crews-apresenta-nova-linha-de-vans-da-volkswagen",
+      "origin_type": "noticia do site",
+      "from_edition": false,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Sinaliza lancamento, nova linha ou expansao industrial.",
+        "Fonte setorial especializada."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://www.meioemensagem.com.br/",
+        "collected_title": "Campanha Terry Crews apresenta nova linha de vans da Volkswagen Criada pela AlmapBBDO, iniciativa marca a entrada da Volkswagen Caminhões e Ônibus no mercado de vans"
+      },
+      "additional_sources": []
+    },
+    {
+      "item_id": "a8548614fca87022",
+      "title": "Grupo Petrópolis lança programa de capacitação digital para donos de bares",
+      "source": "Mercado & Consumo",
+      "source_id": "mercado-consumo-consumer",
+      "segment": "consumer_goods",
+      "segment_label": "Bens de Consumo",
+      "publication_date": null,
+      "consulted_at": "2026-12-15",
+      "company": "Grupo Petropolis",
+      "brand": "",
+      "tags": [],
+      "summary": "Notícias sobre varejo e consumo EDITORIAS VAREJO ECONOMIA RETAIL MEDIA SERVIÇOS SHOPPING CENTERS M&C CAPITAL M&C FRANCHISING PRODUTOS MERCADO&TECH TECNOLOGIA LOGÍSTICA E-COMMERCE ARTIGOS MERCADO&TECH MEIOS DE PAGAMENTO INOVAÇÃO MERCADO&FOOD ABASTECIMENTO FOODSERVICE INDÚSTRIA ARTIGOS MERCADO&FOOD ESPECIAIS M&C MEDIA LABS ENTREVISTAS BORA VAREJAR/YOUTUBE M&C BANDNEWS FM OPINIÃO COLUNISTAS ARTIGOS EVENTOS NRF: RETAIL’S",
+      "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
+      "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
+      "relevance_score": 0,
+      "relevance_level": "baixa",
+      "recommended_action": "descartar",
+      "url": "https://mercadoeconsumo.com.br/10/12/2026/foodservice/grupo-petropolis-lanca-programa-de-capacitacao-digital-para-donos-de-bares/",
+      "origin_type": "noticia do site",
+      "from_edition": false,
+      "edition_date": "",
+      "classification_reasons": [
+        "Data nao identificavel; enviar para revisao manual.",
+        "Menciona empresa prioritaria.",
+        "Fonte setorial especializada.",
+        "Sem conexao clara com produto, embalagem, material, design ou oportunidade."
+      ],
+      "review_required": true,
+      "raw": {
+        "source_homepage": "https://mercadoeconsumo.com.br/",
+        "collected_title": "Grupo Petrópolis lança programa de capacitação digital para donos de bares"
+      },
+      "additional_sources": []
+    },
+    {
       "item_id": "b5c520279a271c1c",
       "title": "#159 - Design no varejo: como criar valor além do preço - Bora Varejar 00:55:16",
       "source": "Mercado & Consumo",
@@ -2410,13 +1725,13 @@
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [
         "cor_acabamento_cmf"
       ],
-      "summary": "Notícias sobre varejo e consumo EDITORIAS VAREJO ECONOMIA RETAIL MEDIA SERVIÇOS SHOPPING CENTERS M&C CAPITAL M&C FRANCHISING PRODUTOS MERCADO&TECH TECNOLOGIA LOGÍSTICA E-COMMERCE ARTIGOS MERCADO&TECH MEIOS DE PAGAMENTO INOVAÇÃO MERCADO&FOOD ABASTECIMENTO FOODSERVICE INDÚSTRIA ARTIGOS MERCADO&FOOD ESPECIAIS ENTREVISTAS BORA VAREJAR/YOUTUBE M&C BANDNEWS FM OPINIÃO COLUNISTAS ARTIGOS EVENTOS NRF: RETAIL’S BIG SHOW NRA S",
+      "summary": "Notícias sobre varejo e consumo EDITORIAS VAREJO ECONOMIA RETAIL MEDIA SERVIÇOS SHOPPING CENTERS M&C CAPITAL M&C FRANCHISING PRODUTOS MERCADO&TECH TECNOLOGIA LOGÍSTICA E-COMMERCE ARTIGOS MERCADO&TECH MEIOS DE PAGAMENTO INOVAÇÃO MERCADO&FOOD ABASTECIMENTO FOODSERVICE INDÚSTRIA ARTIGOS MERCADO&FOOD ESPECIAIS M&C MEDIA LABS ENTREVISTAS BORA VAREJAR/YOUTUBE M&C BANDNEWS FM OPINIÃO COLUNISTAS ARTIGOS EVENTOS NRF: RETAIL’S",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Possivel oportunidade em cor, masterbatch, aditivos e acabamento.",
       "relevance_score": -20,
@@ -2440,24 +1755,24 @@
       "additional_sources": []
     },
     {
-      "item_id": "df554eb6cc8a6c47",
-      "title": "A próxima grande vantagem competitiva não está na IA. Está em quem sabe usá-la",
+      "item_id": "e93a9cea628a137e",
+      "title": "A escala 5×2 e a nova competência de gestão do varejo",
       "source": "Mercado & Consumo",
       "source_id": "mercado-consumo-consumer",
       "segment": "consumer_goods",
       "segment_label": "Bens de Consumo",
       "publication_date": null,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "company": "",
       "brand": "",
       "tags": [],
-      "summary": "Notícias sobre varejo e consumo EDITORIAS VAREJO ECONOMIA RETAIL MEDIA SERVIÇOS SHOPPING CENTERS M&C CAPITAL M&C FRANCHISING PRODUTOS MERCADO&TECH TECNOLOGIA LOGÍSTICA E-COMMERCE ARTIGOS MERCADO&TECH MEIOS DE PAGAMENTO INOVAÇÃO MERCADO&FOOD ABASTECIMENTO FOODSERVICE INDÚSTRIA ARTIGOS MERCADO&FOOD ESPECIAIS ENTREVISTAS BORA VAREJAR/YOUTUBE M&C BANDNEWS FM OPINIÃO COLUNISTAS ARTIGOS EVENTOS NRF: RETAIL’S BIG SHOW NRA S",
+      "summary": "Notícias sobre varejo e consumo EDITORIAS VAREJO ECONOMIA RETAIL MEDIA SERVIÇOS SHOPPING CENTERS M&C CAPITAL M&C FRANCHISING PRODUTOS MERCADO&TECH TECNOLOGIA LOGÍSTICA E-COMMERCE ARTIGOS MERCADO&TECH MEIOS DE PAGAMENTO INOVAÇÃO MERCADO&FOOD ABASTECIMENTO FOODSERVICE INDÚSTRIA ARTIGOS MERCADO&FOOD ESPECIAIS M&C MEDIA LABS ENTREVISTAS BORA VAREJAR/YOUTUBE M&C BANDNEWS FM OPINIÃO COLUNISTAS ARTIGOS EVENTOS NRF: RETAIL’S",
       "why_relevant": "Item mantido fora do dashboard visual por baixa conexao tecnica ou comercial.",
       "avient_connection": "Conexao potencial a revisar manualmente antes de acao comercial.",
       "relevance_score": -30,
       "relevance_level": "baixa",
       "recommended_action": "descartar",
-      "url": "https://mercadoeconsumo.com.br/05/12/2026/noticias/a-proxima-grande-vantagem-competitiva-nao-esta-na-ia-esta-em-quem-sabe-usa-la/",
+      "url": "https://mercadoeconsumo.com.br/11/12/2026/artigos/a-escala-5x2-e-a-nova-competencia-de-gestao-do-varejo/",
       "origin_type": "noticia do site",
       "from_edition": false,
       "edition_date": "",
@@ -2469,12 +1784,12 @@
       "review_required": true,
       "raw": {
         "source_homepage": "https://mercadoeconsumo.com.br/",
-        "collected_title": "A próxima grande vantagem competitiva não está na IA. Está em quem sabe usá-la"
+        "collected_title": "A escala 5×2 e a nova competência de gestão do varejo"
       },
       "additional_sources": []
     }
   ],
-  "discarded_count": 86,
+  "discarded_count": 63,
   "source_statuses": [
     {
       "source_id": "abre",
@@ -2483,11 +1798,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.abre.org.br/",
       "edition_checked": true,
-      "notes": "12 candidato(s) processado(s)."
+      "notes": "11 candidato(s) processado(s)."
     },
     {
       "source_id": "embalagemmarca",
@@ -2496,11 +1811,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://embalagemmarca.com.br/",
       "edition_checked": true,
-      "notes": "18 candidato(s) processado(s)."
+      "notes": "22 candidato(s) processado(s)."
     },
     {
       "source_id": "embanews",
@@ -2509,7 +1824,7 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://embanews.com.br/",
       "edition_checked": true,
@@ -2522,11 +1837,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.pack.com.br/",
       "edition_checked": true,
-      "notes": "12 candidato(s) processado(s)."
+      "notes": "4 candidato(s) processado(s)."
     },
     {
       "source_id": "premio-abre",
@@ -2535,11 +1850,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "monthly_or_event",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://www.premioabre.org.br/",
       "edition_checked": false,
-      "notes": "2 candidato(s) processado(s)."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "instituto-embalagens",
@@ -2548,11 +1863,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "monthly",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://institutodeembalagens.com.br/",
       "edition_checked": true,
-      "notes": "8 candidato(s) processado(s)."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "cetea-ital",
@@ -2561,11 +1876,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "monthly",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://www.ital.sp.gov.br/cetea/",
       "edition_checked": true,
-      "notes": "Consulta realizada, mas nenhum candidato datado e relevante foi identificado."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "fispal-tecnologia",
@@ -2574,11 +1889,11 @@
       "segment_label": "Embalagens Plásticas",
       "cadence": "monthly_or_event",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://www.fispaltecnologia.com.br/",
       "edition_checked": false,
-      "notes": "Consulta realizada, mas nenhum candidato datado e relevante foi identificado."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "abir",
@@ -2587,7 +1902,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://abir.org.br/",
       "edition_checked": true,
@@ -2600,7 +1915,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.abinam.com.br/",
       "edition_checked": true,
@@ -2613,11 +1928,11 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "falha de acesso",
       "homepage": "https://engarrafadormoderno.com.br/",
       "edition_checked": true,
-      "notes": "10 candidato(s) processado(s)."
+      "notes": "HTTP 403 em https://engarrafadormoderno.com.br/"
     },
     {
       "source_id": "coca-cola-brasil",
@@ -2626,7 +1941,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.coca-cola.com/br/pt",
       "edition_checked": false,
@@ -2639,7 +1954,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://coca-colafemsa.com/",
       "edition_checked": false,
@@ -2652,7 +1967,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.ambev.com.br/",
       "edition_checked": false,
@@ -2665,7 +1980,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://citrusbr.com/",
       "edition_checked": false,
@@ -2678,7 +1993,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.abia.org.br/",
       "edition_checked": true,
@@ -2691,7 +2006,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.heinekenbrasil.com.br/",
       "edition_checked": false,
@@ -2704,7 +2019,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.grupopetropolis.com.br/",
       "edition_checked": false,
@@ -2717,7 +2032,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://naturalone.com.br/",
       "edition_checked": false,
@@ -2730,7 +2045,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.leao.com.br/",
       "edition_checked": false,
@@ -2743,7 +2058,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.campolargo.com.br/",
       "edition_checked": false,
@@ -2756,7 +2071,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly_or_event",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.fispaltecnologia.com.br/",
       "edition_checked": false,
@@ -2769,7 +2084,7 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://eletros.org.br/",
       "edition_checked": true,
@@ -2782,11 +2097,11 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "falha de acesso",
       "homepage": "https://www.eletrolarnews.com.br/",
       "edition_checked": true,
-      "notes": "11 candidato(s) processado(s)."
+      "notes": "HTTP 403 em https://www.eletrolarnews.com.br/"
     },
     {
       "source_id": "mondial",
@@ -2795,7 +2110,7 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.mondial.com.br/",
       "edition_checked": false,
@@ -2808,7 +2123,7 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.electrolux.com.br/",
       "edition_checked": false,
@@ -2821,7 +2136,7 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.whirlpool.com/",
       "edition_checked": false,
@@ -2834,7 +2149,7 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.britania.com.br/",
       "edition_checked": false,
@@ -2847,11 +2162,11 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.arno.com.br/",
       "edition_checked": false,
-      "notes": "1 candidato(s) processado(s)."
+      "notes": "2 candidato(s) processado(s)."
     },
     {
       "source_id": "eletrolar-show",
@@ -2860,11 +2175,11 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "monthly_or_event",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://eletrolarshow.com.br/",
       "edition_checked": false,
-      "notes": "1 candidato(s) processado(s)."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "mercado-consumo-appliances",
@@ -2873,11 +2188,11 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "monthly",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://mercadoeconsumo.com.br/",
       "edition_checked": false,
-      "notes": "2 candidato(s) processado(s)."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "mundo-marketing-appliances",
@@ -2886,11 +2201,11 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "monthly",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://www.mundodomarketing.com.br/",
       "edition_checked": false,
-      "notes": "3 candidato(s) processado(s)."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "meio-mensagem-appliances",
@@ -2899,11 +2214,11 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "monthly",
       "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
+      "consulted_at": "2026-12-15",
+      "status": "fora da frequencia operacional",
       "homepage": "https://www.meioemensagem.com.br/",
       "edition_checked": false,
-      "notes": "Consulta realizada, mas nenhum candidato datado e relevante foi identificado."
+      "notes": "Fonte preservada para execucao futura; janela de analise continua em 30 dias."
     },
     {
       "source_id": "abihpec",
@@ -2912,7 +2227,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://abihpec.org.br/",
       "edition_checked": true,
@@ -2925,11 +2240,11 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
-      "status": "sucesso",
+      "consulted_at": "2026-12-15",
+      "status": "sem noticia relevante",
       "homepage": "https://abipla.org.br/",
       "edition_checked": true,
-      "notes": "2 candidato(s) processado(s)."
+      "notes": "Consulta realizada, mas nenhum candidato datado e relevante foi identificado."
     },
     {
       "source_id": "unilever",
@@ -2938,7 +2253,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.unilever.com.br/",
       "edition_checked": false,
@@ -2951,7 +2266,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.loreal.com/en/brazil/",
       "edition_checked": false,
@@ -2964,7 +2279,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://br.pg.com/",
       "edition_checked": false,
@@ -2977,7 +2292,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.reckitt.com/br/",
       "edition_checked": false,
@@ -2990,7 +2305,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.vestacy.com.br/",
       "edition_checked": false,
@@ -3003,7 +2318,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://beautycarebrazil.org.br/",
       "edition_checked": true,
@@ -3016,7 +2331,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://cosmeticinnovation.com.br/",
       "edition_checked": true,
@@ -3029,11 +2344,11 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
+      "consulted_at": "2026-12-15",
+      "status": "sucesso",
       "homepage": "https://www.meioemensagem.com.br/",
       "edition_checked": false,
-      "notes": "Consulta realizada, mas nenhum candidato datado e relevante foi identificado."
+      "notes": "1 candidato(s) processado(s)."
     },
     {
       "source_id": "mundo-marketing-consumer",
@@ -3042,7 +2357,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://www.mundodomarketing.com.br/",
       "edition_checked": false,
@@ -3055,40 +2370,14 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sucesso",
       "homepage": "https://mercadoeconsumo.com.br/",
       "edition_checked": false,
-      "notes": "2 candidato(s) processado(s)."
+      "notes": "3 candidato(s) processado(s)."
     }
   ],
   "sources_without_relevant_news": [
-    {
-      "source_id": "cetea-ital",
-      "source": "CETEA / ITAL",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "cadence": "monthly",
-      "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
-      "homepage": "https://www.ital.sp.gov.br/cetea/",
-      "edition_checked": true,
-      "notes": ""
-    },
-    {
-      "source_id": "fispal-tecnologia",
-      "source": "Fispal Tecnologia",
-      "segment": "packaging",
-      "segment_label": "Embalagens Plásticas",
-      "cadence": "monthly_or_event",
-      "layer": 3,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
-      "homepage": "https://www.fispaltecnologia.com.br/",
-      "edition_checked": false,
-      "notes": ""
-    },
     {
       "source_id": "abir",
       "source": "ABIR",
@@ -3096,7 +2385,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://abir.org.br/",
       "edition_checked": true,
@@ -3109,7 +2398,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://coca-colafemsa.com/",
       "edition_checked": false,
@@ -3122,7 +2411,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.heinekenbrasil.com.br/",
       "edition_checked": false,
@@ -3135,7 +2424,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.grupopetropolis.com.br/",
       "edition_checked": false,
@@ -3148,7 +2437,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://naturalone.com.br/",
       "edition_checked": false,
@@ -3161,7 +2450,7 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly_or_event",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.fispaltecnologia.com.br/",
       "edition_checked": false,
@@ -3174,23 +2463,23 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.britania.com.br/",
       "edition_checked": false,
       "notes": ""
     },
     {
-      "source_id": "meio-mensagem-appliances",
-      "source": "Meio & Mensagem",
-      "segment": "appliances",
-      "segment_label": "Eletrodomésticos",
-      "cadence": "monthly",
-      "layer": 3,
-      "consulted_at": "2026-12-07",
+      "source_id": "abipla",
+      "source": "ABIPLA",
+      "segment": "consumer_goods",
+      "segment_label": "Bens de Consumo",
+      "cadence": "weekly",
+      "layer": 1,
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
-      "homepage": "https://www.meioemensagem.com.br/",
-      "edition_checked": false,
+      "homepage": "https://abipla.org.br/",
+      "edition_checked": true,
       "notes": ""
     },
     {
@@ -3200,7 +2489,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://www.loreal.com/en/brazil/",
       "edition_checked": false,
@@ -3213,27 +2502,27 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "sem noticia relevante",
       "homepage": "https://beautycarebrazil.org.br/",
       "edition_checked": true,
       "notes": ""
-    },
-    {
-      "source_id": "meio-mensagem-consumer",
-      "source": "Meio & Mensagem",
-      "segment": "consumer_goods",
-      "segment_label": "Bens de Consumo",
-      "cadence": "biweekly",
-      "layer": 2,
-      "consulted_at": "2026-12-07",
-      "status": "sem noticia relevante",
-      "homepage": "https://www.meioemensagem.com.br/",
-      "edition_checked": false,
-      "notes": ""
     }
   ],
   "collection_failures": [
+    {
+      "source_id": "engarrafador-moderno",
+      "source": "Engarrafador Moderno",
+      "segment": "beverages",
+      "segment_label": "Bebidas",
+      "cadence": "weekly",
+      "layer": 1,
+      "consulted_at": "2026-12-15",
+      "status": "falha de acesso",
+      "homepage": "https://engarrafadormoderno.com.br/",
+      "edition_checked": true,
+      "notes": "HTTP 403 em https://engarrafadormoderno.com.br/"
+    },
     {
       "source_id": "ambev",
       "source": "Ambev",
@@ -3241,7 +2530,7 @@
       "segment_label": "Bebidas",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.ambev.com.br/",
       "edition_checked": false,
@@ -3254,11 +2543,24 @@
       "segment_label": "Bebidas",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.campolargo.com.br/",
       "edition_checked": false,
       "notes": "fetch failed"
+    },
+    {
+      "source_id": "eletrolar-news",
+      "source": "Eletrolar News / Portal Eletrolar",
+      "segment": "appliances",
+      "segment_label": "Eletrodomésticos",
+      "cadence": "biweekly",
+      "layer": 2,
+      "consulted_at": "2026-12-15",
+      "status": "falha de acesso",
+      "homepage": "https://www.eletrolarnews.com.br/",
+      "edition_checked": true,
+      "notes": "HTTP 403 em https://www.eletrolarnews.com.br/"
     },
     {
       "source_id": "mondial",
@@ -3267,7 +2569,7 @@
       "segment_label": "Eletrodomésticos",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.mondial.com.br/",
       "edition_checked": false,
@@ -3280,7 +2582,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.reckitt.com/br/",
       "edition_checked": false,
@@ -3293,7 +2595,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "weekly",
       "layer": 1,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://www.vestacy.com.br/",
       "edition_checked": false,
@@ -3306,7 +2608,7 @@
       "segment_label": "Bens de Consumo",
       "cadence": "biweekly",
       "layer": 2,
-      "consulted_at": "2026-12-07",
+      "consulted_at": "2026-12-15",
       "status": "falha de acesso",
       "homepage": "https://cosmeticinnovation.com.br/",
       "edition_checked": true,
