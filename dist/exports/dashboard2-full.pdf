@@ -9,7 +9,7 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
 endobj
 4 0 obj
-<< /Length 2661 >>
+<< /Length 2866 >>
 stream
 BT
 /F1 10 Tf
@@ -18,9 +18,9 @@ BT
 0 -24 Td
 (Dashboard 2 - Radar Mercados de Aplicacao & Brand Owners Avient) Tj
 0 -15 Td
-(Atualizacao: 15/12/2026) Tj
+(Atualizacao: 21/12/2026) Tj
 0 -15 Td
-(Janela obrigatoria: 15/11/2026 a 15/12/2026) Tj
+(Janela obrigatoria: 21/11/2026 a 21/12/2026) Tj
 0 -15 Td
 (Status: concluido com falhas por fonte) Tj
 0 -15 Td
@@ -45,6 +45,34 @@ BT
 () Tj
 0 -15 Td
 (Cards principais) Tj
+0 -15 Td
+() Tj
+0 -15 Td
+(Bebidas | score 65 | media) Tj
+0 -15 Td
+(Visualize nossos ultimos lancamentos) Tj
+0 -15 Td
+(Fonte: Leao / Matte Leao / Coca-Cola | Data: 2026-12-15) Tj
+0 -15 Td
+(Resumo: Politica de Privacidade Inicio Produtos Produtos Visualize todos os produtos Lancamentos) Tj
+0 -15 Td
+(Visualize nossos ultimos lancamentos Nossos Mercados Aprenda sobre os mercados que atendemos) Tj
+0 -15 Td
+(Buscar Produto Digite o modelo ou codigo do produto Mais Servicos Assistencia Tecnica Engenharia) Tj
+0 -15 Td
+(de Aplicacao 0800 648 0200 RAT On-line Marketing Manual da Marca Politica de Uso de Marca) Tj
+0 -15 Td
+(Solicitacao de Materiais Treinamentos Agenda de Tre) Tj
+0 -15 Td
+(Relevancia para Avient: Menciona empresa prioritaria. Sinaliza lancamento, nova linha ou) Tj
+0 -15 Td
+(expansao industrial. Fonte oficial de empresa ou associacao. Tags: lancamento.) Tj
+0 -15 Td
+(Conexao: Conexao potencial a revisar manualmente antes de acao comercial.) Tj
+0 -15 Td
+(Acao sugerida: mapear oportunidade) Tj
+0 -15 Td
+(URL: https://www.leao.com.br/produtos/) Tj
 0 -15 Td
 () Tj
 0 -15 Td
@@ -74,8 +102,22 @@ BT
 0 -15 Td
 (- Bebidas | ABINAM: sucesso) Tj
 0 -15 Td
-(- Bebidas | Engarrafador Moderno: falha de acesso) Tj
+(- Bebidas | Engarrafador Moderno: sucesso) Tj
 0 -15 Td
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2888 >>
+stream
+BT
+/F1 10 Tf
+50 748 Td
+(Dashboard 2 - PDF completo) Tj
+0 -24 Td
 (- Bebidas | Coca-Cola Brasil: sucesso) Tj
 0 -15 Td
 (- Bebidas | Coca-Cola FEMSA: sem noticia relevante) Tj
@@ -100,25 +142,11 @@ BT
 0 -15 Td
 (- Eletrodomesticos | Eletros: sucesso) Tj
 0 -15 Td
-(- Eletrodomesticos | Eletrolar News / Portal Eletrolar: falha de acesso) Tj
+(- Eletrodomesticos | Eletrolar News / Portal Eletrolar: sucesso) Tj
 0 -15 Td
 (- Eletrodomesticos | Mondial: falha de acesso) Tj
 0 -15 Td
-ET
-endstream
-endobj
-5 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
-endobj
-6 0 obj
-<< /Length 3233 >>
-stream
-BT
-/F1 10 Tf
-50 748 Td
-(Dashboard 2 - PDF completo) Tj
-0 -24 Td
-(- Eletrodomesticos | Electrolux: sucesso) Tj
+(- Eletrodomesticos | Electrolux: sem noticia relevante) Tj
 0 -15 Td
 (- Eletrodomesticos | Whirlpool / Brastemp / Consul: sucesso) Tj
 0 -15 Td
@@ -162,13 +190,9 @@ BT
 0 -15 Td
 (Falhas de coleta) Tj
 0 -15 Td
-(- Engarrafador Moderno: HTTP 403 em https://engarrafadormoderno.com.br/) Tj
-0 -15 Td
 (- Ambev: HTTP 403 em https://www.ambev.com.br/) Tj
 0 -15 Td
 (- Zanlorenzi / Campo Largo / Oh!Tea: fetch failed) Tj
-0 -15 Td
-(- Eletrolar News / Portal Eletrolar: HTTP 403 em https://www.eletrolarnews.com.br/) Tj
 0 -15 Td
 (- Mondial: HTTP 403 em https://www.mondial.com.br/) Tj
 0 -15 Td
@@ -182,30 +206,6 @@ BT
 0 -15 Td
 (Itens para revisao manual) Tj
 0 -15 Td
-(- Reciclagem quimica viabiliza nova embalagem flexivel para alimentos \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Mimibi tem perfumes em stick esgotados nos primeiros dias de lancamento \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Bebidas Verallia e Casa Perini: inovacao sem redesign Quando a embalagem redefine o) Tj
-0 -15 Td
-(posicionamento do produto 10 de dezembro de 2026  2 min \(Revista Pack\)) Tj
-0 -15 Td
-(- SUSTENTABILIDADE \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Cargill leva marca Liza para azeites e inova com garrafa PET \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Novo Guia: Por que o PET e o futuro das embalagens sustentaveis para alimentos e bebidas) Tj
-0 -15 Td
-(\(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Plastico representa ate 85% dos residuos encontrados em praias \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Sustentabilidade \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Como Hellmanns reduziu o uso de plastico nas embalagens no Brasil \(EmbalagemMarca\)) Tj
-0 -15 Td
-(- Licoes sobre embalagem que aprendi no dia a dia \(EmbalagemMarca\)) Tj
-0 -15 Td
 ET
 endstream
 endobj
@@ -213,24 +213,44 @@ endobj
 << /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
 endobj
 8 0 obj
-<< /Length 3380 >>
+<< /Length 3809 >>
 stream
 BT
 /F1 10 Tf
 50 748 Td
 (Dashboard 2 - PDF completo) Tj
 0 -24 Td
+(- Entrevista: como a Reckitt reinventou a embalagem de Veja \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Reciclagem quimica viabiliza nova embalagem flexivel para alimentos \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Mimibi tem perfumes em stick esgotados nos primeiros dias de lancamento \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Lux renova linha de sabonetes liquidos \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- SUSTENTABILIDADE \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Aos 100 anos, CRS Brands usa a embalagem para expandir ocasioes de consumo e modernizar marcas) Tj
+0 -15 Td
+(iconicas \(EmbalagemMarca\)) Tj
+0 -15 Td
 (- Cargill leva marca Liza para azeites e inova com garrafa PET \(EmbalagemMarca\)) Tj
 0 -15 Td
-(- Casa Perini aposta no mercado zero alcool com embalagem tradicional de espumante) Tj
+(- Kohll Beauty apresenta Calendario do Advento com a embalagem O Tempo \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Novo Guia: Por que o PET e o futuro das embalagens sustentaveis para alimentos e bebidas) Tj
 0 -15 Td
 (\(EmbalagemMarca\)) Tj
 0 -15 Td
-(- Vittai e Tetra Pak lancam a primeira bebida a base de gergelim em embalagem cartonada do) Tj
+(- Como Hellmanns reduziu o uso de plastico nas embalagens no Brasil \(EmbalagemMarca\)) Tj
 0 -15 Td
-(Brasil \(EmbalagemMarca\)) Tj
+(- Kohll Beauty apresenta Calendario do Advento com a embalagem O Tempo \(EmbalagemMarca\)) Tj
 0 -15 Td
-(- Cargill leva marca Liza para azeites e inova com garrafa PET \(EmbalagemMarca\)) Tj
+(- Sustentabilidade \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Suco OQ adota novas garrafas cilindricas \(EmbalagemMarca\)) Tj
+0 -15 Td
+(- Quando a inovacao tambem esta na embalagem \(EmbalagemMarca\)) Tj
 0 -15 Td
 (- Vinhos: Como a VIK transforma embalagens em cultura, luxo e sustentabilidade \(EmbalagemMarca\)) Tj
 0 -15 Td
@@ -238,13 +258,15 @@ BT
 0 -15 Td
 (- Grandes Cases de Embalagem \(EmbalagemMarca\)) Tj
 0 -15 Td
+(- Beauty Wheaton apresenta novas tecnologias de decoracao do vidro Textura acucarada amplia a) Tj
+0 -15 Td
+(experiencia sensorial dos frascos 21 de dezembro de 2026  2 min \(Revista Pack\)) Tj
+0 -15 Td
 (- WEPINK CELEBRA 5 ANOS DE ATUACAO COM LANCAMENTO DA FRAGRANCIA EXCLUSIVA VF \(Embanews\)) Tj
 0 -15 Td
-(- CAMIL AMPLIA PORTFOLIO COM LANCAMENTO DE CAMIL SNACK FIT \(Embanews\)) Tj
+(- Alimentos Rossio de Abrantes aposta em embalagem de edicao limitada Design premiado reforca) Tj
 0 -15 Td
-(- Bebidas Por tras da embalagem, entretanto, existe uma cadeia que merece tanta atencao quanto o) Tj
-0 -15 Td
-(design. 2 de setembro de 2026  2 min \(Revista Pack\)) Tj
+(exclusividade de azeite premium 17 de dezembro de 2026  2 min \(Revista Pack\)) Tj
 0 -15 Td
 (- CORONA LANCA LATA COM ABERTURA TOTAL DA TAMPA \(Embanews\)) Tj
 0 -15 Td
@@ -252,19 +274,25 @@ BT
 0 -15 Td
 (- JURUPINGA PASSA A USAR GARRAFAS PRODUZIDAS PELA VERALLIA \(Embanews\)) Tj
 0 -15 Td
-(- Sustentabilidade \(Embanews\)) Tj
+(- Bebidas O-I Glass redesenha garrafa do Suco OQ Engenharia de embalagens: quando o formato faz) Tj
 0 -15 Td
-(- ZEMPACK DESENVOLVE EMBALAGEM METALICA PARA OSTRAS COM VIDA UTIL DE ATE DOIS ANOS \(Embanews\)) Tj
+(a diferenca 15 de dezembro de 2026  2 min \(Revista Pack\)) Tj
+0 -15 Td
+(- NEVE APOSTA EM EMBALAGEM COMPACTA PARA AMPLIAR PRESENCA FORA DE CASA \(Embanews\)) Tj
+0 -15 Td
+(- Sustentabilidade \(Embanews\)) Tj
 0 -15 Td
 (- INDUSTRIA DE PRODUTOS DE LIMPEZA COMEMORA ALTOS INDICES DE RECICLAGEM DE EMBALAGENS) Tj
 0 -15 Td
 (POS-CONSUMO \(Embanews\)) Tj
 0 -15 Td
-(- Alimentos A embalagem metalica permite longa conservacao sem necessidade de refrigeracao 6 de) Tj
+(- Industria Mais do que uma tendencia tecnologica, a identificacao inteligente representa um dos) Tj
 0 -15 Td
-(agosto de 2026  2 min \(Revista Pack\)) Tj
+(pilares da chamada Embalagem 5.0 5 de agosto de 2026  2 min \(Revista Pack\)) Tj
 0 -15 Td
 (- Ultima edicao/publicacao consultada - Revista Pack \(Revista Pack\)) Tj
+0 -15 Td
+(- IMPRESSAO MAIS EFICIENTE E SUSTENTAVEL COMECA PELO CONTROLE DE PROCESSOS \(Embanews\)) Tj
 0 -15 Td
 (- ESTRATEGIA, EXECUCAO E PESSOAS: O TRIANGULO DA PERFORMANCE SUSTENTAVEL \(Embanews\)) Tj
 0 -15 Td
@@ -272,21 +300,77 @@ BT
 0 -15 Td
 (\(Embanews\)) Tj
 0 -15 Td
+(- Beauty Dow apresenta novo elastomero para cosmeticos 28 de setembro de 2026  2 min \(Revista) Tj
+0 -15 Td
+(Pack\)) Tj
+0 -15 Td
+(- solucoes em foco Coca-Cola Andina agora tambem produz cerveja Sustentabilidade, qualidade e) Tj
+0 -15 Td
+(eficiencia orientaram a escolha da Krones e... \(Engarrafador Moderno\)) Tj
+0 -15 Td
+ET
+endstream
+endobj
+9 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
+endobj
+10 0 obj
+<< /Length 3304 >>
+stream
+BT
+/F1 10 Tf
+50 748 Td
+(Dashboard 2 - PDF completo) Tj
+0 -24 Td
+(- Solar Coca-Cola estabeleceu o objetivo de atingir a neutralidade de PET em solo mato-grossense) Tj
+0 -15 Td
+(ate o final de 2026 \(Engarrafador Moderno\)) Tj
+0 -15 Td
 (- Sustentabilidade \(Coca-Cola Brasil\)) Tj
 0 -15 Td
-(- Sustentabilidade \(ABIA\)) Tj
+(- Sustentabilidade \(Engarrafador Moderno\)) Tj
 0 -15 Td
-(- Eletrodomesticos \(Electrolux\)) Tj
+(- Empresas Salton cresce em vendas e alcanca R$ 615 milhoes em... Vinicola gaucha projeta) Tj
+0 -15 Td
+(comercializar mais de 13 milhoes de garrafas de espumante e alcancar... \(Engarrafador Moderno\)) Tj
+0 -15 Td
+(- solucoes em foco Cervejaria 4.0: automacao inteligente e... Uma planta real, inteligente e) Tj
+0 -15 Td
+(sustentavel, que mostra como a tecnologia... \(Engarrafador Moderno\)) Tj
+0 -15 Td
+(- solucoes em foco Embalagem bem pensada Um sistema de linha totalmente automatizado e baseado) Tj
+0 -15 Td
+(em dados para o... \(Engarrafador Moderno\)) Tj
+0 -15 Td
+(- Mundo Valgroup redireciona investimentos para... Companhia mantem reciclagem como pilar) Tj
+0 -15 Td
+(estrategico de crescimento e... \(Engarrafador Moderno\)) Tj
+0 -15 Td
+(- Embalagens N.OVO chega ao mercado em embalagem... Produto lancado pela Mantiqueira Brasil) Tj
+0 -15 Td
+(elimina necessidade de cadeia... \(Engarrafador Moderno\)) Tj
+0 -15 Td
+(- Engarrafador Moderno \(Engarrafador Moderno\)) Tj
+0 -15 Td
+(- Sustentabilidade \(ABIA\)) Tj
 0 -15 Td
 (- Whirlpool Dishwashers Most inclusive lower rack design on the market Shop Now \(Whirlpool /) Tj
 0 -15 Td
 (Brastemp / Consul\)) Tj
 0 -15 Td
-(- Lancamentos Maquina de Cafe Automatica Krups Coffee Crush Experience CCE1 Voltagem 127V 220V) Tj
+(- Arquitetura & Design \(Eletrolar News / Portal Eletrolar\)) Tj
 0 -15 Td
-(R$ 2 . 599 , 99 a vista ou ate 10 x R$ 259 , 99 sem juros ADICIONAR AO CARRINHO \(Arno / Groupe) Tj
+(- Jader Almeida cria camas e comedouros para integrar os pets a decoracao \(Eletrolar News /) Tj
 0 -15 Td
-(SEB\)) Tj
+(Portal Eletrolar\)) Tj
+0 -15 Td
+(- Studio AHO inaugura showroom no Centro de Sao Paulo e amplia presenca no design \(Eletrolar) Tj
+0 -15 Td
+(News / Portal Eletrolar\)) Tj
+0 -15 Td
+(- Regenera Project transforma plastico descartado em moveis e objetos de design \(Eletrolar News) Tj
+0 -15 Td
+(/ Portal Eletrolar\)) Tj
 0 -15 Td
 (- Lancamentos Encontre em primeira mao as novidades que acabaram de chegar a nossa loja. \(Arno /) Tj
 0 -15 Td
@@ -298,43 +382,27 @@ BT
 0 -15 Td
 (- Praticas sustentaveis \(Eletros\)) Tj
 0 -15 Td
-(- Dove apresenta nova linha Cachos Esculturais + Acido Linoleico \(Unilever Brasil / Unilever) Tj
-0 -15 Td
-(Global\)) Tj
-0 -15 Td
 (- Sustentabilidade \(Unilever Brasil / Unilever Global\)) Tj
 0 -15 Td
 (- Visualizacao Sustentabilidade \(Unilever Brasil / Unilever Global\)) Tj
 0 -15 Td
 (- Sustentabilidade Digital \(Unilever Brasil / Unilever Global\)) Tj
 0 -15 Td
-ET
-endstream
-endobj
-9 0 obj
-<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 8 0 R >>
-endobj
-10 0 obj
-<< /Length 679 >>
-stream
-BT
-/F1 10 Tf
-50 748 Td
-(Dashboard 2 - PDF completo) Tj
-0 -24 Td
 (- Sustentabilidade \(P&G Brasil / P&G Global\)) Tj
 0 -15 Td
-(- Campanha Terry Crews apresenta nova linha de vans da Volkswagen Criada pela AlmapBBDO,) Tj
+(- Mars promove mudancas na estrutura de marketing Ricardo Marinho assume direcao de marketing da) Tj
 0 -15 Td
-(iniciativa marca a entrada da Volkswagen Caminhoes e Onibus no mercado de vans \(Meio & Mensagem\)) Tj
+(Mars Pet Nutrition e Ana Kachel a gerencia de Pedigree 3 dias atras \(Meio & Mensagem\)) Tj
 0 -15 Td
-(- Grupo Petropolis lanca programa de capacitacao digital para donos de bares \(Mercado & Consumo\)) Tj
+(- +Pet chega a Belem e amplia rede para 16 unidades no Brasil \(Mercado & Consumo\)) Tj
 0 -15 Td
 (- #159 - Design no varejo: como criar valor alem do preco - Bora Varejar 00:55:16 \(Mercado &) Tj
 0 -15 Td
 (Consumo\)) Tj
 0 -15 Td
-(- A escala 52 e a nova competencia de gestao do varejo \(Mercado & Consumo\)) Tj
+(- Futebol Mapfre amplia parceria com Conmebol e renova ate 2030 Alem da Libertadores masculina,) Tj
+0 -15 Td
+(marca aparecera na competicao feminina e outras modalidades 3 dias atras \(Meio & Mensagem\)) Tj
 0 -15 Td
 ET
 endstream
@@ -349,15 +417,15 @@ xref
 0000000058 00000 n 
 0000000134 00000 n 
 0000000204 00000 n 
-0000002917 00000 n 
-0000003043 00000 n 
-0000006328 00000 n 
-0000006454 00000 n 
-0000009886 00000 n 
-0000010012 00000 n 
-0000010743 00000 n 
+0000003122 00000 n 
+0000003248 00000 n 
+0000006188 00000 n 
+0000006314 00000 n 
+0000010175 00000 n 
+0000010301 00000 n 
+0000013658 00000 n 
 trailer
 << /Size 12 /Root 1 0 R >>
 startxref
-10871
+13786
 %%EOF
